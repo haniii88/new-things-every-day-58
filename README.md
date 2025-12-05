@@ -1,4 +1,4 @@
-/* New Things Every Day — Da 58 */
+/* New Things Every Day — Day 58 */
 /* Generates a daily log entry with a unique identifier */
 
 function dailyLog58() {
